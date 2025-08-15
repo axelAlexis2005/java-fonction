@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS Project 2: Function Playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Lets Discover JavaScript Function </h1>
+    <button id="themeToggle">🌗 Switch Theme</button>
+
+    <section class="card">
+      <h2>🔤String Manipulation </h2>
+      <input type="text" id="stringInput" placeholder="Enter" />
+      <button onclick="runStringFunctions()" title="Reverse, count, and capitalize your string">Run</button>
+      <div id="stringResults" class="results"></div>
+    </section>
+
+    <section class="card">
+      <h2>🔢Array </h2>
+      <input type="text" id="arrayInput" placeholder="Enter numbers (comma-separated)" />
+      <button onclick="runArrayFunctions()" title="Find max, min, sum, and filter even numbers">Run</button>
+      <div id="arrayResults" class="results"></div>
+    </section>
+
+    <section class="card">
+      <h2>🧮Math </h2>
+      <input type="number" id="mathInput" placeholder="Enter a number" />
+      <button onclick="runMathFunctions()" title="Factorial, prime check, and Fibonacci sequence">Run</button>
+      <div id="mathResults" class="results"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+  </body>
+</body>
+</html>
